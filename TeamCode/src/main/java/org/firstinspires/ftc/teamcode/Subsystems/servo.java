@@ -5,10 +5,9 @@ import com.qualcomm.robotcore.hardware.Servo;
 
 public class servo {
 
-    // ---------- Settings ----------
     private static final String SERVO_NAME = "servo";
     private static final double POSITION_OFF = 0.0;
-    private static final double POSITION_ON = 1.0;
+    private static final double POSITION_ON = 1.0; // αλλαξε το σε -1.0 αμα πηγαινει αναποδα
 
     private final Servo servo;
     private boolean on = false;
