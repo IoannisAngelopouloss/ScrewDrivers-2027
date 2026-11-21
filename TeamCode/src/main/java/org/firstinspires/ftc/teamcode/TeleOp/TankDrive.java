@@ -1,4 +1,4 @@
-package org.firstinspires.ftc.teamcode.TeleOp;
+/*package org.firstinspires.ftc.teamcode.TeleOp;
 
 import com.qualcomm.robotcore.eventloop.opmode.LinearOpMode;
 import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
@@ -55,10 +55,9 @@ public class TankDrive extends LinearOpMode {
             telemetry.addData("Intake On", intake.isOn());
             telemetry.addData("Shooter (B)", shooter.isMainOn());
             telemetry.addData("Middle Shooter (X)", shooter.isMiddleOn());
-            telemetry.addData("Servo (Y)", servo.isOn() ? "1" : "0");
             telemetry.update();
         }
 
         shooter.stop();
     }
-}
+} */
