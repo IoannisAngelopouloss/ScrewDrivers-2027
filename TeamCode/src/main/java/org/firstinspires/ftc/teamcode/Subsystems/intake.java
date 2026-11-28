@@ -6,11 +6,10 @@ import com.qualcomm.robotcore.hardware.HardwareMap;
 
 public class intake {
 
-    // ---------- Settings ----------
-    private static final String MOTOR_NAME = "intake";              // name in the Robot Configuration
+    private static final String MOTOR_NAME = "intake";
     private static final DcMotorSimple.Direction DIRECTION =
-            DcMotorSimple.Direction.FORWARD;                        // flip to REVERSE if it spins the wrong way
-    private static final double POWER = 1.0;                        // 0..1
+            DcMotorSimple.Direction.FORWARD;
+    private static final double POWER = 1.0;
 
     private final DcMotor motor;
     private boolean on = false;
