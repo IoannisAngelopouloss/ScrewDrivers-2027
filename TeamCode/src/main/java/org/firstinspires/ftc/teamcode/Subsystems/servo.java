@@ -1,11 +1,9 @@
-package org.firstinspires.ftc.teamcode.Subsystems;
+/* package org.firstinspires.ftc.teamcode.Subsystems;
 
 import com.qualcomm.robotcore.hardware.HardwareMap;
 import com.qualcomm.robotcore.hardware.Servo;
 
-/**
- *
- */
+
 public class servo {
 
     private static final String SERVO_1_NAME = "servo1";
@@ -46,4 +44,4 @@ public class servo {
     public boolean isOn() {
         return on;
     }
-}
+} */

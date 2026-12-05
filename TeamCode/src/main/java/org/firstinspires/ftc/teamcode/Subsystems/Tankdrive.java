@@ -1,18 +1,18 @@
-package org.firstinspires.ftc.teamcode.Subsystems;
+/*package org.firstinspires.ftc.teamcode.Subsystems;
 
 import com.qualcomm.robotcore.hardware.DcMotor;
 import com.qualcomm.robotcore.hardware.DcMotorSimple;
 import com.qualcomm.robotcore.hardware.HardwareMap;
 import com.qualcomm.robotcore.util.Range;
 
-public class drivetrain {
+public class Tankdrive {
 
     private static final double DEADZONE = 0.1;
 
     private final DcMotor lMotor;
     private final DcMotor rMotor;
 
-    public drivetrain(HardwareMap hardwareMap) {
+    public Tankdrive(HardwareMap hardwareMap) {
         lMotor = hardwareMap.get(DcMotor.class, "lMotor");
         rMotor = hardwareMap.get(DcMotor.class, "rMotor");
 
@@ -40,4 +40,4 @@ public class drivetrain {
     private double deadzone(double value) {
         return Math.abs(value) < DEADZONE ? 0 : value;
     }
-}
+} */
